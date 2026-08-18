@@ -1,0 +1,6 @@
+{
+  "name": "FirebaseApp",
+  "description": "Aplicativo Flutter com Firebase: autenticação, Firestore em tempo real, Storage e gerador de código Dart/Flutter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
