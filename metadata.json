@@ -1,6 +1,5 @@
 {
   "name": "Firebase Real-Time Notes - Semana 5",
   "description": "Roteiro prático de sincronização em tempo real com Firestore e Flutter (Semana 5).",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "requestFramePermissions": []
 }
